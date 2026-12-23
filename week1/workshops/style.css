@@ -1,0 +1,169 @@
+
+/* General styling */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+
+/* Header */
+
+header {
+    background-color: #4a78a8;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Navigation */
+
+nav {
+    background-color: #333;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: lightblue;
+}
+
+
+/* Main layout using Grid */
+
+main {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 15px;
+    padding: 15px;
+}
+
+
+/* Sections */
+
+section {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #4a78a8;
+}
+
+
+/* Image */
+
+img {
+    width: 100%;
+}
+
+figure {
+    margin: 10px 0;
+}
+
+figcaption {
+    text-align: center;
+    font-size: 14px;
+}
+
+
+/* Learning resources using Grid */
+
+.resource-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.resource-card {
+    background-color: #e8e8e8;
+    padding: 15px;
+}
+
+
+/* Subjects using Flexbox */
+
+.subject-list {
+    display: flex;
+    gap: 10px;
+}
+
+.subject {
+    background-color: #e8e8e8;
+    padding: 10px;
+    flex: 1;
+}
+
+
+/* Sidebar */
+
+aside {
+    background-color: #e2e2e2;
+    padding: 15px;
+}
+
+aside a {
+    color: #315d85;
+}
+
+
+/* Video */
+
+iframe {
+    max-width: 100%;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+
+/* Tablet */
+
+@media screen and (max-width: 768px) {
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .subject-list {
+        flex-direction: column;
+    }
+
+}
+
+
+/* Mobile */
+
+@media screen and (max-width: 480px) {
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 8px;
+    }
+
+}
