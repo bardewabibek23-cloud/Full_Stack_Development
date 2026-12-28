@@ -1,0 +1,14 @@
+<?php $_shouldextend[1]=1; ?>
+
+<?php $this->startSection('title', 'About Us'); ?>
+
+<?php $this->startSection('content'); ?>
+
+ <h2>About Us</h2>
+
+ <p>Welcome to the Student Learning Resource Platform.</p>
+
+ <p>This platform provides learning resources to students.</p>
+
+<?php $this->stopSection(); ?>
+<?php if (isset($_shouldextend[1])) { echo $this->runChild('layout'); } ?>
