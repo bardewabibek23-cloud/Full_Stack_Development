@@ -1,0 +1,166 @@
+/* General page settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: #263746;
+    background-color: #eef3f7;
+    line-height: 1.7;
+}
+
+/* Website header */
+header {
+    background-color: #172f46;
+    color: #ffffff;
+    padding: 22px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.brand {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Navigation links */
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #55d6be;
+}
+
+/* Main content */
+main {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(30, 55, 75, 0.07);
+}
+
+h1, h2, h3 {
+    color: #173c54;
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 30px;
+}
+
+a {
+    color: #087f8c;
+}
+
+a:hover {
+    color: #075b68;
+}
+
+/* Form editor */
+.editor {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin: 25px 0;
+    max-width: 520px;
+}
+
+/* Form fields and buttons */
+input, select, button {
+    font: inherit;
+    padding: 11px 14px;
+    border: 1px solid #cbd7df;
+    border-radius: 7px;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #55bfc0;
+    border-color: #168b91;
+}
+
+button {
+    background-color: #087f8c;
+    color: white;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #075b68;
+}
+
+/* Database table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 13px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e2e9ee;
+}
+
+th {
+    background-color: #e2f0f1;
+    color: #173c54;
+    font-weight: 700;
+}
+
+tr:hover td {
+    background-color: #f6fafb;
+}
+
+td a {
+    margin-right: 10px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Product images */
+.product-image {
+    width: 95px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Supporting text */
+.muted {
+    color: #71818e;
+}
+
+.error {
+    color: #bd3434;
+    background-color: #fff0f0;
+    padding: 10px;
+    border-radius: 6px;
+}
+
